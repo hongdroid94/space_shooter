@@ -1,0 +1,292 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #000;
+    color: white;
+    font-family: 'Helvetica Neue', sans-serif;
+}
+
+canvas {
+    display: block;
+}
+
+#start-screen {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.75);
+    padding: 40px 60px;
+    border-radius: 15px;
+    border: 2px solid #444;
+}
+
+#start-screen h1 {
+    font-size: 48px;
+    color: #00d9ff;
+    margin-top: 0;
+    margin-bottom: 30px;
+    text-shadow: 0 0 10px #00d9ff;
+}
+
+.difficulty-selector {
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.difficulty-selector label {
+    cursor: pointer;
+    padding: 10px 15px;
+    border: 2px solid #555;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+.difficulty-selector input[type="radio"] {
+    display: none; /* 라디오 버튼 숨기기 */
+}
+
+.difficulty-selector span {
+    font-size: 18px;
+}
+
+/* 일반 선택자 */
+.difficulty-selector label:has(input[type="radio"]:checked) {
+    border-color: #00d9ff;
+    box-shadow: 0 0 10px #00d9ff;
+}
+
+.difficulty-selector input[type="radio"]:checked + span {
+    color: #00d9ff;
+    font-weight: bold;
+}
+
+/* Easy 난이도 - 초록색 */
+.difficulty-selector label:has(input[value="easy"]:checked) {
+    border-color: #4CAF50;
+    box-shadow: 0 0 10px #4CAF50;
+}
+.difficulty-selector label:has(input[value="easy"]:checked) span {
+    color: #4CAF50;
+}
+
+/* Normal 난이도 - 청록색 (기본) */
+.difficulty-selector label:has(input[value="normal"]:checked) {
+    border-color: #00d9ff;
+    box-shadow: 0 0 10px #00d9ff;
+}
+.difficulty-selector label:has(input[value="normal"]:checked) span {
+    color: #00d9ff;
+}
+
+/* Hard 난이도 - 빨간색 */
+.difficulty-selector label:has(input[value="hard"]:checked) {
+    border-color: #F44336;
+    box-shadow: 0 0 10px #F44336;
+}
+.difficulty-selector label:has(input[value="hard"]:checked) span {
+    color: #F44336;
+}
+
+#start-button {
+    font-size: 22px;
+    padding: 12px 30px;
+    cursor: pointer;
+    border: 2px solid #00d9ff;
+    background-color: transparent;
+    color: #00d9ff;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+    text-shadow: 0 0 5px #00d9ff;
+}
+
+#start-button:hover {
+
+    background-color: #00d9ff;
+
+    color: black;
+
+    box-shadow: 0 0 15px #00d9ff;
+
+}
+
+
+
+#game-over-screen {
+
+    position: absolute;
+
+    top: 50%;
+
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    text-align: center;
+
+    background-color: rgba(0, 0, 0, 0.75);
+
+    padding: 40px 60px;
+
+    border-radius: 15px;
+
+    border: 2px solid #F44336;
+
+}
+
+
+
+#game-over-screen h1 {
+
+    font-size: 48px;
+
+    color: #F44336;
+
+    margin-top: 0;
+
+    margin-bottom: 20px;
+
+    text-shadow: 0 0 10px #F44336;
+
+}
+
+
+
+#game-over-screen p {
+
+    font-size: 24px;
+
+    margin-bottom: 30px;
+
+}
+
+
+
+#restart-button {
+
+    font-size: 22px;
+
+    padding: 12px 30px;
+
+    cursor: pointer;
+
+    border: 2px solid #F44336;
+
+    background-color: transparent;
+
+    color: #F44336;
+
+    border-radius: 8px;
+
+    transition: all 0.2s ease;
+
+    text-shadow: 0 0 5px #F44336;
+
+}
+
+
+
+#restart-button:hover {
+
+
+
+    background-color: #F44336;
+
+
+
+    color: white;
+
+
+
+    box-shadow: 0 0 15px #F44336;
+
+
+
+}
+
+
+
+
+
+
+
+.high-score {
+
+
+
+    margin-top: 20px;
+
+
+
+    font-size: 18px;
+
+
+
+    color: #aaa;
+
+
+
+}
+
+
+
+
+
+
+
+#new-high-score-message {
+
+
+
+    font-size: 22px;
+
+
+
+    color: #ffd700; /* Gold color */
+
+
+
+    text-shadow: 0 0 10px #ffd700;
+
+
+
+    margin-bottom: 15px;
+
+
+
+}
+
+
+
+
+
+
+
+#score {
+
+
+
+    position: absolute;
+
+
+
+    top: 15px;
+
+    right: 20px;
+
+    font-size: 24px;
+
+    font-weight: bold;
+
+}
+
+
+
+.hidden {
+
+    display: none;
+
+}

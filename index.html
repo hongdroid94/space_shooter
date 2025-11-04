@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Shooter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="start-screen">
+        <h1>Space Shooter</h1>
+        <div class="difficulty-selector">
+            <label>
+                <input type="radio" name="difficulty" value="easy">
+                <span>Easy</span>
+            </label>
+            <label>
+                <input type="radio" name="difficulty" value="normal" checked>
+                <span>Normal</span>
+            </label>
+            <label>
+                <input type="radio" name="difficulty" value="hard">
+                <span>Hard</span>
+            </label>
+        </div>
+        <button id="start-button">게임 시작</button>
+        <p class="high-score">High Score: <span id="start-high-score">0</span></p>
+    </div>
+
+    <canvas id="gameCanvas"></canvas>
+
+    <div id="game-over-screen" class="hidden">
+        <h1>GAME OVER</h1>
+        <p id="new-high-score-message" class="hidden">New High Score!</p>
+        <p>Final Score: <span id="final-score">0</span></p>
+        <p class="high-score">High Score: <span id="end-high-score">0</span></p>
+        <button id="restart-button">다시 시작</button>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
